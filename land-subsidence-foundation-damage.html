@@ -7,6 +7,9 @@
 <meta name="description" content="Land subsidence foundation damage: how sinking ground differs from settlement, the New Orleans pattern, and what repair can and cannot do about it today.">
 <meta name="google-site-verification" content="8R0cK7rj9qh1JPum9supwtRJjURBvRtQoiXYzea0U1w">
 <link rel="canonical" href="https://foundationrepair-khaki.vercel.app/land-subsidence-foundation-damage">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Zilla+Slab:wght@500;600;700&family=Public+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 <script type="application/ld+json">
 {
@@ -183,17 +186,27 @@
 </script>
 </head>
 <body>
-<header class="site-header">
-  <div class="wrap header-in">
-    <a class="brand" href="index.html">FoundationMatch</a>
-    <nav>
+<header class="site">
+  <div class="wrap">
+    <a class="brand" href="index.html" aria-label="FoundationMatch home">
+      <svg class="mark" width="34" height="34" viewBox="0 0 34 34" aria-hidden="true">
+        <rect x="1.5" y="1.5" width="31" height="31" fill="none" stroke="currentColor" stroke-width="2.5"/>
+        <path d="M7 21 L17 9 L27 21" fill="none" stroke="var(--clay)" stroke-width="3"/>
+        <line x1="6" y1="25.5" x2="28" y2="25.5" stroke="currentColor" stroke-width="2.5"/>
+      </svg>
+      <span>
+        <span class="name">Foundation<span>Match</span></span>
+        <span class="tag">Costs · Signs · Local specialists</span>
+      </span>
+    </a>
+    <nav class="main" aria-label="Main">
       <a href="foundation-repair.html">Foundation repair</a>
       <a href="foundation-repair-cost.html">Costs</a>
       <a href="foundation-repair-cost-calculator.html">Cost calculator</a>
       <a href="how-it-works.html">How it works</a>
       <a href="index.html#cities">Cities</a>
-      <a href="#quote" class="nav-cta">Free inspection</a>
     </nav>
+    <a class="btn" href="#quote">Request a free inspection</a>
   </div>
 </header>
 <main class="wrap">
@@ -204,18 +217,20 @@
     <p>This guide explains the mechanism in plain language, how to tell a sinking house from sinking ground, and how the pattern plays out in our two Gulf pilot cities: New Orleans, the extreme American case, built on delta soil with large districts below sea level, and Gulfport, where sandy coastal soils and a high water table produce a milder, different version. It ends with what repair can genuinely do, which is protect the house, and what it cannot, which is stop the ground.</p>
     <a class="button" href="#quote">Request a free inspection</a>
   </section>
-<figure class="visual"><svg viewBox="0 0 720 300" role="img" aria-label="Soil layers under a typical home: movement happens in the active zone; stable strata below it do not move with the seasons." xmlns="http://www.w3.org/2000/svg"><rect x="0" y="0" width="720" height="300" fill="#f7f3ea"/><rect x="300" y="30" width="150" height="55" fill="#c8ccd2" stroke="#5a6068" stroke-width="2"/><path d="M288 30 L375 6 L462 30 Z" fill="#8a4f3d"/><rect x="315" y="85" width="120" height="20" fill="#9aa0a8"/><rect x="0" y="105" width="720" height="55" fill="#d9c49a"/><text x="18" y="129" font-size="13" fill="#fff">Topsoil</text><rect x="0" y="160" width="720" height="60" fill="#b39b6d"/><text x="18" y="184" font-size="13" fill="#fff">Active zone — moisture swings live here</text><rect x="0" y="220" width="720" height="40" fill="#8f7a52"/><text x="18" y="244" font-size="13" fill="#fff">Subsoil</text><rect x="0" y="260" width="720" height="40" fill="#6d5c3e"/><text x="18" y="284" font-size="13" fill="#fff">Stable bearing strata</text><line x1="520" y1="112" x2="520" y2="212" stroke="#3d6e9e" stroke-width="3" stroke-dasharray="6 5"/><text x="532" y="150" font-size="13" fill="#3d6e9e">Water table</text><text x="532" y="170" font-size="13" fill="#3d6e9e">(high in wet seasons)</text></svg><figcaption>Soil layers under a typical home: movement happens in the active zone; stable strata below it do not move with the seasons.</figcaption></figure>
+<figure class="visual"><svg viewBox="0 0 720 300" role="img" aria-label="Soil layers under a typical home: movement happens in the active zone; stable strata below it do not move with the seasons." xmlns="http://www.w3.org/2000/svg"><rect x="0" y="0" width="720" height="300" fill="#f7f3ea"/><rect x="300" y="30" width="150" height="55" fill="#c8ccd2" stroke="#5a6068" stroke-width="2"/><path d="M288 30 L375 6 L462 30 Z" fill="#8a4f3d"/><rect x="315" y="85" width="120" height="20" fill="#9aa0a8"/><rect x="0" y="105" width="720" height="55" fill="#d9c49a"/><text x="18" y="129" font-size="13" fill="#fff">Topsoil</text><rect x="0" y="160" width="720" height="60" fill="#b39b6d"/><text x="18" y="184" font-size="13" fill="#fff">Active zone — moisture swings live here</text><rect x="0" y="220" width="720" height="40" fill="#8f7a52"/><text x="18" y="244" font-size="13" fill="#fff">Subsoil</text><rect x="0" y="260" width="720" height="40" fill="#6d5c3e"/><text x="18" y="284" font-size="13" fill="#fff">Stable bearing strata</text><line x1="520" y1="112" x2="520" y2="212" stroke="#a8492b" stroke-width="3" stroke-dasharray="6 5"/><text x="532" y="150" font-size="13" fill="#a8492b">Water table</text><text x="532" y="170" font-size="13" fill="#a8492b">(high in wet seasons)</text></svg><figcaption>Soil layers under a typical home: movement happens in the active zone; stable strata below it do not move with the seasons.</figcaption></figure>
 <section>
   <h2>How delta ground sinks: the subsidence mechanism</h2>
-  <p>A river delta is a construction site the river never finishes. Sediment arrives loose and saturated, full of plant matter, and as new layers accumulate the older ones are buried and squeezed. Left alone, the surface roughly holds its level because fresh sediment keeps arriving. Drain and levee the land, as every delta city does, and the replenishment stops while the squeezing continues. The organic fraction makes it worse: exposed to air by drainage, peat and organic silt literally rot away, converting solid soil into gas and water and leaving nothing behind.</p>
-  <p>Groundwater ties the system together. Pumping water from beneath a district lowers the pressure holding soil grains apart, letting them pack tighter. Even without pumping, a drained water table leaves organic soils above it to oxidize. The result is ground sinking under a house that can continue for generations, at rates set by soil composition rather than by anything the building did. It is the slowest foundation problem in this series of guides, and the least impressed by a single property&#x27;s repairs.</p>
-    <div class="qa"><h3>Is my house sinking or is the ground subsiding?</h3><p class="faq-a">Check the pattern. If only your house is dropping, especially under its heaviest parts, that is usually settlement of the building into its soil. If the whole street sits lower than it used to, fences and driveways across the neighborhood show the same strain, and flooding keeps getting worse, the ground itself is subsiding. Subsidence is a landscape problem; settlement is a lot problem.</p></div>
-    <div class="qa"><h3>Can subsidence be stopped?</h3><p class="faq-a">At the scale of one house, no. Regional subsidence is driven by soil and water conditions across a whole district, and no repair on a single lot reverses it. What a homeowner can do is protect the house itself: support the foundation on deeper, stable material where it exists, keep the structure level, and manage water on the lot. Stopping the region sinking is infrastructure work, not foundation repair.</p></div>
+  <p class="body dropcap">A river delta is a construction site the river never finishes. Sediment arrives loose and saturated, full of plant matter, and as new layers accumulate the older ones are buried and squeezed. Left alone, the surface roughly holds its level because fresh sediment keeps arriving. Drain and levee the land, as every delta city does, and the replenishment stops while the squeezing continues. The organic fraction makes it worse: exposed to air by drainage, peat and organic silt literally rot away, converting solid soil into gas and water and leaving nothing behind.</p>
+  <p class="body">Groundwater ties the system together. Pumping water from beneath a district lowers the pressure holding soil grains apart, letting them pack tighter. Even without pumping, a drained water table leaves organic soils above it to oxidize. The result is ground sinking under a house that can continue for generations, at rates set by soil composition rather than by anything the building did. It is the slowest foundation problem in this series of guides, and the least impressed by a single property&#x27;s repairs.</p>
+  <div class="qa-grid">
+    <div class="qa-card"><p class="q"><span class="qa-tag">Q.</span>Is my house sinking or is the ground subsiding?</p><p class="a faq-a"><span class="qa-tag">A.</span>Check the pattern. If only your house is dropping, especially under its heaviest parts, that is usually settlement of the building into its soil. If the whole street sits lower than it used to, fences and driveways across the neighborhood show the same strain, and flooding keeps getting worse, the ground itself is subsiding. Subsidence is a landscape problem; settlement is a lot problem.</p></div>
+    <div class="qa-card"><p class="q"><span class="qa-tag">Q.</span>Can subsidence be stopped?</p><p class="a faq-a"><span class="qa-tag">A.</span>At the scale of one house, no. Regional subsidence is driven by soil and water conditions across a whole district, and no repair on a single lot reverses it. What a homeowner can do is protect the house itself: support the foundation on deeper, stable material where it exists, keep the structure level, and manage water on the lot. Stopping the region sinking is infrastructure work, not foundation repair.</p></div>
+  </div>
 </section>
 <section>
   <h2>Subsidence versus settlement: two different problems wearing the same cracks</h2>
-  <p>The cracks look alike, which is why the two get confused, but their behaviour diverges. Settlement is worst early in a building&#x27;s life, or where fill was poorly compacted, and it decelerates: each year moves less than the year before, and a crack monitor shows the damage going quiet. Soil subsidence repair questions start from the opposite observation: movement that continues at a steady background pace for decades, shared by neighbouring properties, and indifferent to whether the house on top was recently repaired.</p>
-  <p>One practical test is the fence line. Settlement stops at your lot boundary; subsidence does not. If the house across the street, the pavement, and the drainage ditch are all part of the same slow story, you are looking at ground movement. The distinction decides the repair strategy: settlement can be permanently underpinned and finished, while subsidence calls for support plus a maintenance relationship with the house, planned re-leveling included.</p>
+  <p class="body dropcap">The cracks look alike, which is why the two get confused, but their behaviour diverges. Settlement is worst early in a building&#x27;s life, or where fill was poorly compacted, and it decelerates: each year moves less than the year before, and a crack monitor shows the damage going quiet. Soil subsidence repair questions start from the opposite observation: movement that continues at a steady background pace for decades, shared by neighbouring properties, and indifferent to whether the house on top was recently repaired.</p>
+  <p class="body">One practical test is the fence line. Settlement stops at your lot boundary; subsidence does not. If the house across the street, the pavement, and the drainage ditch are all part of the same slow story, you are looking at ground movement. The distinction decides the repair strategy: settlement can be permanently underpinned and finished, while subsidence calls for support plus a maintenance relationship with the house, planned re-leveling included.</p>
   <table class="data"><caption>Subsidence versus settlement at a glance</caption>
     <thead><tr><th>Question</th><th>Subsidence</th><th>Settlement</th></tr></thead>
     <tbody>
@@ -225,31 +240,55 @@
       <tr><td>Can repair end it?</td><td>No; repair protects the house, ground keeps sinking</td><td>Yes; underpinning to stable soil finishes it</td></tr>
     </tbody>
   </table>
-    <div class="qa"><h3>What is the difference between subsidence and settlement?</h3><p class="faq-a">Settlement is a building pressing its soil down or its soil shrinking, usually worst early in a house&#x27;s life or where fill was poorly compacted, and it slows with time. Subsidence is the ground surface across an area losing elevation, driven by the soil itself changing: organic material decomposing, sediments compacting, water being withdrawn. Settlement slows; subsidence, left alone, continues.</p></div>
-    <div class="qa"><h3>Why do raised houses need re-leveling so often in subsiding areas?</h3><p class="faq-a">Because the ground keeps moving after the house is fixed. A raised pier-and-beam house is leveled by adjusting its piers and sills, which works until the soil drops further and the piers effectively stand at different heights again. In subsiding districts, periodic re-leveling is normal maintenance, planned the way repainting is, rather than a sign the last job failed.</p></div>
+  <div class="qa-grid">
+    <div class="qa-card"><p class="q"><span class="qa-tag">Q.</span>What is the difference between subsidence and settlement?</p><p class="a faq-a"><span class="qa-tag">A.</span>Settlement is a building pressing its soil down or its soil shrinking, usually worst early in a house&#x27;s life or where fill was poorly compacted, and it slows with time. Subsidence is the ground surface across an area losing elevation, driven by the soil itself changing: organic material decomposing, sediments compacting, water being withdrawn. Settlement slows; subsidence, left alone, continues.</p></div>
+    <div class="qa-card"><p class="q"><span class="qa-tag">Q.</span>Why do raised houses need re-leveling so often in subsiding areas?</p><p class="a faq-a"><span class="qa-tag">A.</span>Because the ground keeps moving after the house is fixed. A raised pier-and-beam house is leveled by adjusting its piers and sills, which works until the soil drops further and the piers effectively stand at different heights again. In subsiding districts, periodic re-leveling is normal maintenance, planned the way repainting is, rather than a sign the last job failed.</p></div>
+  </div>
 </section>
 <section>
   <h2>Subsidence in our pilot cities: New Orleans and Gulfport</h2>
-  <p>New Orleans is the textbook case. Built in the crescent of the Mississippi on delta soil, the city drained its backswamps and sank with them: research by Tulane geographer Richard Campanella, based on LIDAR measurement, puts roughly 49 percent of the urbanized tri-parish area below sea level. The districts that sank deepest are the ones drained latest and built on the most organic soil: Lakeview, Gentilly, New Orleans East and the Lower Ninth Ward, where organic-soil subsidence and post-Katrina settlement define the local foundation story. The original city had it right: the French Quarter and Garden District sit on the natural levee ridge, several feet above sea level, and largely escaped both flooding and the worst sinking.</p>
-  <p>The housing stock encodes the adaptation. Historic raised pier-and-beam and raised-basement homes across Uptown, Mid-City, the Marigny and Bywater, and Algiers Point can be re-leveled as the ground falls, which is why pier settlement and leveling is a distinct, routine service category there rather than an emergency trade. Gulfport, our second Gulf city, is the contrast: sandy coastal soils and a high water table near the shore and Bayou Bernard, where settlement is more about sand, water and post-Katrina rebuild stock than deep organic subsidence, and where raised beach cottages and inland 1960s ranch slabs follow two different foundation profiles in one small market.</p>
-    <div class="qa"><h3>Why is so much of New Orleans below sea level?</h3><p class="faq-a">The city was built on young delta soils that compact and sink once drained and built on. Research by Tulane geographer Richard Campanella, based on LIDAR data, puts roughly 49 percent of the urbanized tri-parish area below sea level. The natural levee ridge along the river stayed high, which is why the French Quarter and Garden District sit on the city&#x27;s best ground.</p></div>
-    <div class="qa"><h3>What foundation problems come with living below sea level?</h3><p class="faq-a">The list starts with drainage: your lot cannot shed water downhill, so moisture management is constant, and any ground loss shows up as worsening street and yard flooding. Add foundations chasing sinking soil, raised homes drifting out of level, and slabs cracking as the ground beneath them consolidates unevenly. Below-sea-level ownership means budgeting for leveling and drainage as recurring maintenance, not one-time repairs.</p></div>
+  <p class="body dropcap">New Orleans is the textbook case. Built in the crescent of the Mississippi on delta soil, the city drained its backswamps and sank with them: research by Tulane geographer Richard Campanella, based on LIDAR measurement, puts roughly 49 percent of the urbanized tri-parish area below sea level. The districts that sank deepest are the ones drained latest and built on the most organic soil: Lakeview, Gentilly, New Orleans East and the Lower Ninth Ward, where organic-soil subsidence and post-Katrina settlement define the local foundation story. The original city had it right: the French Quarter and Garden District sit on the natural levee ridge, several feet above sea level, and largely escaped both flooding and the worst sinking.</p>
+  <p class="body">The housing stock encodes the adaptation. Historic raised pier-and-beam and raised-basement homes across Uptown, Mid-City, the Marigny and Bywater, and Algiers Point can be re-leveled as the ground falls, which is why pier settlement and leveling is a distinct, routine service category there rather than an emergency trade. Gulfport, our second Gulf city, is the contrast: sandy coastal soils and a high water table near the shore and Bayou Bernard, where settlement is more about sand, water and post-Katrina rebuild stock than deep organic subsidence, and where raised beach cottages and inland 1960s ranch slabs follow two different foundation profiles in one small market.</p>
+  <div class="qa-grid">
+    <div class="qa-card"><p class="q"><span class="qa-tag">Q.</span>Why is so much of New Orleans below sea level?</p><p class="a faq-a"><span class="qa-tag">A.</span>The city was built on young delta soils that compact and sink once drained and built on. Research by Tulane geographer Richard Campanella, based on LIDAR data, puts roughly 49 percent of the urbanized tri-parish area below sea level. The natural levee ridge along the river stayed high, which is why the French Quarter and Garden District sit on the city&#x27;s best ground.</p></div>
+    <div class="qa-card"><p class="q"><span class="qa-tag">Q.</span>What foundation problems come with living below sea level?</p><p class="a faq-a"><span class="qa-tag">A.</span>The list starts with drainage: your lot cannot shed water downhill, so moisture management is constant, and any ground loss shows up as worsening street and yard flooding. Add foundations chasing sinking soil, raised homes drifting out of level, and slabs cracking as the ground beneath them consolidates unevenly. Below-sea-level ownership means budgeting for leveling and drainage as recurring maintenance, not one-time repairs.</p></div>
+  </div>
 </section>
 <section>
   <h2>Repairing on subsiding ground: protect the house, respect the ground</h2>
-  <p>Soil subsidence repair starts by changing what carries the house. Steel piers, at $1,000 to $2,500 each installed in published ranges, transfer the structure&#x27;s load through the sinking surface soils to deeper, firmer material, and a typical structural repair runs $4,000 to $12,000. Raised houses are often handled the other way: piers and sills adjusted or supplemented so the house can be re-leveled now and again later. Slabs on badly consolidating ground may need support plus void filling where soil has pulled away beneath them. What all the honest versions share is an admission: the ground will keep moving, so the system is chosen to tolerate or be adjusted to that movement.</p>
-  <p>The wasted spending in subsidence country is cosmetic certainty. Repeatedly patching cracks without support buys the same crack at intervals. Jacking a slab level without addressing the consolidating soil beneath books a second appointment with the same problem. And aggressive lot drainage, tempting in a wet city, can backfire on organic soils by drying and oxidizing them faster. The right conversation with any contractor there starts with one question: what is your repair standing on, and what happens when the ground under it drops further?</p>
-    <div class="qa"><h3>How do you repair a foundation on subsiding soil?</h3><p class="faq-a">The usual answer is to stop asking the surface soil to carry the house. Steel piers, at $1,000 to $2,500 each installed in published ranges, transfer the load to deeper, firmer material, and a typical structural repair runs $4,000 to $12,000. Raised houses are often re-leveled on adjusted or added piers instead. Cosmetic patching without deep support only hides a moving house.</p></div>
-    <div class="qa"><h3>Can I do anything to slow subsidence on my own lot?</h3><p class="faq-a">A little, at the margins. Keep drainage from stripping soil away, avoid pumping groundwater, fix plumbing leaks quickly, and think twice before aggressive dewatering, because drying organic delta soil makes it oxidize and shrink faster. None of this stops a district from subsiding. It keeps your lot from sinking faster than your neighbors&#x27; and protects the foundation work you pay for.</p></div>
+  <p class="body dropcap">Soil subsidence repair starts by changing what carries the house. Steel piers, at $1,000 to $2,500 each installed in published ranges, transfer the structure&#x27;s load through the sinking surface soils to deeper, firmer material, and a typical structural repair runs $4,000 to $12,000. Raised houses are often handled the other way: piers and sills adjusted or supplemented so the house can be re-leveled now and again later. Slabs on badly consolidating ground may need support plus void filling where soil has pulled away beneath them. What all the honest versions share is an admission: the ground will keep moving, so the system is chosen to tolerate or be adjusted to that movement.</p>
+  <p class="body">The wasted spending in subsidence country is cosmetic certainty. Repeatedly patching cracks without support buys the same crack at intervals. Jacking a slab level without addressing the consolidating soil beneath books a second appointment with the same problem. And aggressive lot drainage, tempting in a wet city, can backfire on organic soils by drying and oxidizing them faster. The right conversation with any contractor there starts with one question: what is your repair standing on, and what happens when the ground under it drops further?</p>
+  <div class="qa-grid">
+    <div class="qa-card"><p class="q"><span class="qa-tag">Q.</span>How do you repair a foundation on subsiding soil?</p><p class="a faq-a"><span class="qa-tag">A.</span>The usual answer is to stop asking the surface soil to carry the house. Steel piers, at $1,000 to $2,500 each installed in published ranges, transfer the load to deeper, firmer material, and a typical structural repair runs $4,000 to $12,000. Raised houses are often re-leveled on adjusted or added piers instead. Cosmetic patching without deep support only hides a moving house.</p></div>
+    <div class="qa-card"><p class="q"><span class="qa-tag">Q.</span>Can I do anything to slow subsidence on my own lot?</p><p class="a faq-a"><span class="qa-tag">A.</span>A little, at the margins. Keep drainage from stripping soil away, avoid pumping groundwater, fix plumbing leaks quickly, and think twice before aggressive dewatering, because drying organic delta soil makes it oxidize and shrink faster. None of this stops a district from subsiding. It keeps your lot from sinking faster than your neighbors&#x27; and protects the foundation work you pay for.</p></div>
+  </div>
 </section>
-<section>
+<section class="faq">
   <h2>Frequently asked questions</h2>
-    <div class="qa"><h3>What are the signs of subsidence rather than ordinary settlement?</h3><p class="faq-a">Look beyond your own walls. Subsidence shows up as a neighborhood pattern: several houses cracking the same way, streets and driveways dropping relative to curbs, gates and fences leaning together, and flooding that worsens over years. Cracks from subsidence also keep progressing instead of stabilizing. A single house with one old, stable crack is telling a different, smaller story.</p></div>
-    <div class="qa"><h3>Does subsidence damage a house evenly across the whole lot?</h3><p class="faq-a">No, and the unevenness is the damage. Ground rarely sinks at one tidy rate: soil is thicker in one spot, wetter in another, more organic under the old garden. So one side of the house drops faster, floors tilt, and rigid materials like brick and tile crack where the twist concentrates. Uniform sinking would mostly threaten drainage; differential sinking threatens structure.</p></div>
-    <div class="qa"><h3>Should I buy a house in a subsiding area?</h3><p class="faq-a">Plenty of people do, happily, in cities like New Orleans where the culture and the housing stock are worth it. Go in with open eyes: get the foundation evaluated, ask about the leveling history, budget recurring leveling and drainage work as ownership costs, and understand local flood exposure. A subsiding district is a manageable condition, not an automatic deal-breaker.</p></div>
-    <div class="qa"><h3>Why does my raised house feel bouncy or out of level years after a repair?</h3><p class="faq-a">Because leveling is a position, not a permanent state, on sinking ground. Piers and sills hold the house where they were set while the soil continues to consolidate below, so the relationship between house and ground drifts again. Bouncy floors can also mean individual piers have settled or timber has aged. A fresh level survey tells you which piers moved and by how much.</p></div>
-    <div class="qa"><h3>Will filling the low spots in my yard fix subsidence?</h3><p class="faq-a">No. Fill raises the surface, and for drainage and appearances that can be worth doing, but it does nothing about the soil column compacting underneath, and heavy new fill can even add load that speeds consolidation in soft ground. Fill is landscaping. Foundation support and district drainage are the structural answers, and they work at completely different depths.</p></div>
-    <div class="qa"><h3>How fast does the ground subside?</h3><p class="faq-a">Slowly enough to ignore for years and steadily enough to matter over a mortgage. Subsidence is measured in the accumulation: the crack that widens a little each year, the door adjusted twice in a decade, the street that floods where it never used to. There is no universal rate we can honestly quote for your lot; a surveyor comparing elevations over time gives the only number that counts.</p></div>
+  <details>
+    <summary><span class="q-no">Q.01</span>What are the signs of subsidence rather than ordinary settlement?<span class="plus" aria-hidden="true">+</span></summary>
+    <div class="a"><p class="faq-a">Look beyond your own walls. Subsidence shows up as a neighborhood pattern: several houses cracking the same way, streets and driveways dropping relative to curbs, gates and fences leaning together, and flooding that worsens over years. Cracks from subsidence also keep progressing instead of stabilizing. A single house with one old, stable crack is telling a different, smaller story.</p></div>
+  </details>
+  <details>
+    <summary><span class="q-no">Q.02</span>Does subsidence damage a house evenly across the whole lot?<span class="plus" aria-hidden="true">+</span></summary>
+    <div class="a"><p class="faq-a">No, and the unevenness is the damage. Ground rarely sinks at one tidy rate: soil is thicker in one spot, wetter in another, more organic under the old garden. So one side of the house drops faster, floors tilt, and rigid materials like brick and tile crack where the twist concentrates. Uniform sinking would mostly threaten drainage; differential sinking threatens structure.</p></div>
+  </details>
+  <details>
+    <summary><span class="q-no">Q.03</span>Should I buy a house in a subsiding area?<span class="plus" aria-hidden="true">+</span></summary>
+    <div class="a"><p class="faq-a">Plenty of people do, happily, in cities like New Orleans where the culture and the housing stock are worth it. Go in with open eyes: get the foundation evaluated, ask about the leveling history, budget recurring leveling and drainage work as ownership costs, and understand local flood exposure. A subsiding district is a manageable condition, not an automatic deal-breaker.</p></div>
+  </details>
+  <details>
+    <summary><span class="q-no">Q.04</span>Why does my raised house feel bouncy or out of level years after a repair?<span class="plus" aria-hidden="true">+</span></summary>
+    <div class="a"><p class="faq-a">Because leveling is a position, not a permanent state, on sinking ground. Piers and sills hold the house where they were set while the soil continues to consolidate below, so the relationship between house and ground drifts again. Bouncy floors can also mean individual piers have settled or timber has aged. A fresh level survey tells you which piers moved and by how much.</p></div>
+  </details>
+  <details>
+    <summary><span class="q-no">Q.05</span>Will filling the low spots in my yard fix subsidence?<span class="plus" aria-hidden="true">+</span></summary>
+    <div class="a"><p class="faq-a">No. Fill raises the surface, and for drainage and appearances that can be worth doing, but it does nothing about the soil column compacting underneath, and heavy new fill can even add load that speeds consolidation in soft ground. Fill is landscaping. Foundation support and district drainage are the structural answers, and they work at completely different depths.</p></div>
+  </details>
+  <details>
+    <summary><span class="q-no">Q.06</span>How fast does the ground subside?<span class="plus" aria-hidden="true">+</span></summary>
+    <div class="a"><p class="faq-a">Slowly enough to ignore for years and steadily enough to matter over a mortgage. Subsidence is measured in the accumulation: the crack that widens a little each year, the door adjusted twice in a decade, the street that floods where it never used to. There is no universal rate we can honestly quote for your lot; a surveyor comparing elevations over time gives the only number that counts.</p></div>
+  </details>
 </section>
 <section>
   <h2>Related guides</h2>
@@ -262,36 +301,58 @@
       <a class="city-card" href="expansive-clay-foundation-problems.html"><strong>Expansive Clay Foundation Problems</strong></a>
   </div>
 </section>
-
-<section class="cta" id="quote">
-  <h2>Request a free foundation inspection</h2>
-  <p>Tell us where you are and what you are seeing — a local specialist will call you back to schedule it.</p>
-  <!-- PLACEHOLDER: form endpoint not connected yet. Wire action="#" to the lead
-       endpoint / CRM before launch. -->
-  <form action="#" method="post">
-    <label>Full name
-      <input type="text" name="name" autocomplete="name" required>
-    </label>
-    <label>Phone number
-      <input type="tel" name="phone" autocomplete="tel" required>
-    </label>
-    <label>City
-      <input type="text" name="city" required>
-    </label>
-    <label>What are you noticing? (optional)
-      <textarea name="details" rows="3" placeholder="Cracks, sticking doors, sloping floors, water in the basement..."></textarea>
-    </label>
-    <button type="submit">Request my free inspection</button>
-  </form>
-  <!-- PLACEHOLDER: call-tracking number goes here before launch. No number is
-       shown in the draft on purpose — do not invent one. -->
-  <p class="call-note">Prefer to talk first? [Call-tracking phone number to be added before launch]</p>
-</section>
-
-</main>
-<footer class="site-footer">
+<div class="request" id="quote">
   <div class="wrap">
-    <p><strong>FoundationMatch</strong> connects homeowners with independent local foundation specialists. We are an information and matching service, not a contractor — your inspection and repair are handled by the local professional you are matched with.</p>
+    <div>
+      <span class="mono-note">Form FM-REQ-01 · No obligation</span>
+      <h2>Request a free foundation inspection</h2>
+      <p>Tell us where you are and what you are seeing — a local specialist will call you back to schedule it. The inspection and written quote are free; you owe nothing if you decline the work.</p>
+      <p style="font-size:.9rem;">Urgent signs — active water entry, a wall visibly moving, a door that suddenly won't close — say so in the notes. Companies triage those first.</p>
+      <!-- PLACEHOLDER: call-tracking number goes here before launch. No number is
+           shown in the draft on purpose — do not invent one. -->
+      <p class="call-note">Prefer to talk first? [Call-tracking phone number to be added before launch]</p>
+    </div>
+    <!-- PLACEHOLDER: form endpoint not connected yet. Wire action="#" to the lead
+         endpoint / CRM before launch. -->
+    <form class="req-form" id="reqForm" action="#" method="post" novalidate>
+      <div>
+        <label for="f-name">Name</label>
+        <input id="f-name" name="name" type="text" autocomplete="name" placeholder="Your name" required />
+      </div>
+      <div>
+        <label for="f-city">City</label>
+        <select id="f-city" name="city">
+                <option>Des Moines, IA</option>
+                <option>Baton Rouge, LA</option>
+                <option>New Orleans, LA</option>
+                <option>Shreveport, LA</option>
+                <option>Lexington, KY</option>
+                <option>Madison, WI</option>
+                <option>Cedar Rapids, IA</option>
+                <option>Gulfport, MS</option>
+                <option>Boise, ID</option>
+                <option>Abilene, TX</option>
+        </select>
+      </div>
+      <div>
+        <label for="f-phone">Phone</label>
+        <input id="f-phone" name="phone" type="tel" autocomplete="tel" placeholder="So the local company can call you back" required />
+      </div>
+      <div>
+        <label for="f-notes">What are you seeing?</label>
+        <textarea id="f-notes" name="notes" rows="3" placeholder="e.g. Sticking doors upstairs, stair-step crack on the north wall…"></textarea>
+      </div>
+      <button class="btn" type="submit">Request my free inspection</button>
+      <p class="form-msg" id="formMsg" role="status"></p>
+      <p class="mono-note" style="margin:0;">Form preview · Requests are not sent yet</p>
+    </form>
+  </div>
+</div>
+</main>
+<footer class="site">
+  <div class="wrap">
+    <span class="f-brand">Foundation<span>Match</span></span>
+    <p><strong>FoundationMatch</strong> connects homeowners with independent local foundation specialists. We are an information and matching service, not a contractor — your inspection and repair are handled by the local professional you are matched with. Prices shown are published national ranges compiled October 2026, not quotes.</p>
     <div class="foot-cols">
     <div class="foot-col"><h3>Services</h3>
       <ul>
@@ -348,5 +409,32 @@
     </div>
   </div>
 </footer>
+<script>
+(function () {
+  var slider = document.getElementById('piers');
+  if (slider) {
+    var count = document.getElementById('pierCount');
+    var calc = document.getElementById('estCalc');
+    var total = document.getElementById('estTotal');
+    function money(n) { return '$' + n.toLocaleString('en-US'); }
+    function update() {
+      var n = parseInt(slider.value, 10);
+      count.textContent = ('0' + n).slice(-2);
+      calc.textContent = n + ' \u00d7 $1,000\u2013$2,500 per pier';
+      total.textContent = money(n * 1000) + ' \u2013 ' + money(n * 2500);
+    }
+    slider.addEventListener('input', update);
+    update();
+  }
+  var form = document.getElementById('reqForm');
+  if (form) {
+    form.addEventListener('submit', function (ev) {
+      ev.preventDefault();
+      document.getElementById('formMsg').textContent =
+        'Form preview only \u2014 this form is not connected yet. On the live site it passes your request to a local company.';
+    });
+  }
+})();
+</script>
 </body>
 </html>

@@ -7,6 +7,9 @@
 <meta name="description" content="Frost heave explained in plain terms: how ice lenses lift soil, porches, and shallow footings, how to tell heave from settlement, and what prevents it.">
 <meta name="google-site-verification" content="8R0cK7rj9qh1JPum9supwtRJjURBvRtQoiXYzea0U1w">
 <link rel="canonical" href="https://foundationrepair-khaki.vercel.app/frost-heave-explained">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Zilla+Slab:wght@500;600;700&family=Public+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 <script type="application/ld+json">
 {
@@ -183,17 +186,27 @@
 </script>
 </head>
 <body>
-<header class="site-header">
-  <div class="wrap header-in">
-    <a class="brand" href="index.html">FoundationMatch</a>
-    <nav>
+<header class="site">
+  <div class="wrap">
+    <a class="brand" href="index.html" aria-label="FoundationMatch home">
+      <svg class="mark" width="34" height="34" viewBox="0 0 34 34" aria-hidden="true">
+        <rect x="1.5" y="1.5" width="31" height="31" fill="none" stroke="currentColor" stroke-width="2.5"/>
+        <path d="M7 21 L17 9 L27 21" fill="none" stroke="var(--clay)" stroke-width="3"/>
+        <line x1="6" y1="25.5" x2="28" y2="25.5" stroke="currentColor" stroke-width="2.5"/>
+      </svg>
+      <span>
+        <span class="name">Foundation<span>Match</span></span>
+        <span class="tag">Costs · Signs · Local specialists</span>
+      </span>
+    </a>
+    <nav class="main" aria-label="Main">
       <a href="foundation-repair.html">Foundation repair</a>
       <a href="foundation-repair-cost.html">Costs</a>
       <a href="foundation-repair-cost-calculator.html">Cost calculator</a>
       <a href="how-it-works.html">How it works</a>
       <a href="index.html#cities">Cities</a>
-      <a href="#quote" class="nav-cta">Free inspection</a>
     </nav>
+    <a class="btn" href="#quote">Request a free inspection</a>
   </div>
 </header>
 <main class="wrap">
@@ -204,43 +217,69 @@
     <p>This explainer covers how to tell frost heave from settlement, because they are often confused and the fixes differ, which parts of a property heave most, and what prevention actually works. For the deeper regional treatment of freeze-thaw damage to foundation walls, this page pairs with our freeze-thaw foundation damage guide.</p>
     <a class="button" href="#quote">Request a free inspection</a>
   </section>
-<figure class="visual"><svg viewBox="0 0 720 300" role="img" aria-label="The repair process: inspection, an itemised written quote, then the repair itself under warranty." xmlns="http://www.w3.org/2000/svg"><defs><marker id="arr" markerWidth="9" markerHeight="9" refX="7" refY="3" orient="auto"><path d="M0,0 L8,3 L0,6 Z" fill="#5b7a4e"/></marker></defs><rect x="20" y="95" width="215" height="105" rx="10" fill="#eef4ea" stroke="#5b7a4e" stroke-width="2"/><circle cx="50" cy="125" r="16" fill="#5b7a4e"/><text x="50" y="131" font-size="17" fill="#fff" text-anchor="middle" font-weight="bold">1</text><text x="65" y="131" font-size="16.5" font-weight="bold" fill="#243024">Free inspection</text><text x="38" y="163" font-size="13.5" fill="#44503f">measurements + diagnosis</text><path d="M 238 147 L 270 147" stroke="#5b7a4e" stroke-width="3" marker-end="url(#arr)"/><rect x="255" y="95" width="215" height="105" rx="10" fill="#eef4ea" stroke="#5b7a4e" stroke-width="2"/><circle cx="285" cy="125" r="16" fill="#5b7a4e"/><text x="285" y="131" font-size="17" fill="#fff" text-anchor="middle" font-weight="bold">2</text><text x="300" y="131" font-size="16.5" font-weight="bold" fill="#243024">Written quote</text><text x="273" y="163" font-size="13.5" fill="#44503f">itemised, pier by pier</text><path d="M 473 147 L 505 147" stroke="#5b7a4e" stroke-width="3" marker-end="url(#arr)"/><rect x="490" y="95" width="215" height="105" rx="10" fill="#eef4ea" stroke="#5b7a4e" stroke-width="2"/><circle cx="520" cy="125" r="16" fill="#5b7a4e"/><text x="520" y="131" font-size="17" fill="#fff" text-anchor="middle" font-weight="bold">3</text><text x="535" y="131" font-size="16.5" font-weight="bold" fill="#243024">Repair + warranty</text><text x="508" y="163" font-size="13.5" fill="#44503f">documented, transferable</text></svg><figcaption>The repair process: inspection, an itemised written quote, then the repair itself under warranty.</figcaption></figure>
+<figure class="visual"><svg viewBox="0 0 720 300" role="img" aria-label="The repair process: inspection, an itemised written quote, then the repair itself under warranty." xmlns="http://www.w3.org/2000/svg"><defs><marker id="arr" markerWidth="9" markerHeight="9" refX="7" refY="3" orient="auto"><path d="M0,0 L8,3 L0,6 Z" fill="#2e4f47"/></marker></defs><rect x="20" y="95" width="215" height="105" rx="10" fill="#dde7e1" stroke="#2e4f47" stroke-width="2"/><circle cx="50" cy="125" r="16" fill="#2e4f47"/><text x="50" y="131" font-size="17" fill="#fff" text-anchor="middle" font-weight="bold">1</text><text x="65" y="131" font-size="16.5" font-weight="bold" fill="#1c1a16">Free inspection</text><text x="38" y="163" font-size="13.5" fill="#45423a">measurements + diagnosis</text><path d="M 238 147 L 270 147" stroke="#2e4f47" stroke-width="3" marker-end="url(#arr)"/><rect x="255" y="95" width="215" height="105" rx="10" fill="#dde7e1" stroke="#2e4f47" stroke-width="2"/><circle cx="285" cy="125" r="16" fill="#2e4f47"/><text x="285" y="131" font-size="17" fill="#fff" text-anchor="middle" font-weight="bold">2</text><text x="300" y="131" font-size="16.5" font-weight="bold" fill="#1c1a16">Written quote</text><text x="273" y="163" font-size="13.5" fill="#45423a">itemised, pier by pier</text><path d="M 473 147 L 505 147" stroke="#2e4f47" stroke-width="3" marker-end="url(#arr)"/><rect x="490" y="95" width="215" height="105" rx="10" fill="#dde7e1" stroke="#2e4f47" stroke-width="2"/><circle cx="520" cy="125" r="16" fill="#2e4f47"/><text x="520" y="131" font-size="17" fill="#fff" text-anchor="middle" font-weight="bold">3</text><text x="535" y="131" font-size="16.5" font-weight="bold" fill="#1c1a16">Repair + warranty</text><text x="508" y="163" font-size="13.5" fill="#45423a">documented, transferable</text></svg><figcaption>The repair process: inspection, an itemised written quote, then the repair itself under warranty.</figcaption></figure>
 <section>
   <h2>What Is Frost Heave, Step by Step</h2>
-  <p>Frost heave starts when a freezing front moves down into wet ground. Just ahead of that front, thin films of unfrozen water cling to soil particles, and the frozen soil above pulls that water upward through the fine pores of silt and clay. The arriving water freezes onto the bottom of a growing ice layer, an ice lens, which thickens as long as water keeps feeding it. Each lens lifts everything above it. Several lenses at different depths can stack their lift, which is how inches of movement accumulate over a single cold season.</p>
-  <p>The process explains its own preferences. Coarse gravel and clean sand barely heave because their large pores do not draw water upward. Silts heave the most, and fine clays heave moderately while also swelling. In Des Moines, freeze-thaw cycling works on older masonry and stone foundations every cold season, and in Cedar Rapids long, cold, snowy winters give lenses months of steady growth. Water supply decides severity: a wet fall followed by hard cold is the classic recipe for a bad heave year.</p>
-    <div class="qa"><h3>Can frost heave lift a foundation?</h3><p class="faq-a">Yes, frost heave can lift a foundation, but it lifts shallow ones. Footings poured above the depth frost reaches, common on additions, garages, porches, and older construction, sit within the freezing zone and can be jacked upward by growing ice lenses. The main footings of a house built to local code sit below frost reach, so whole-house lifting is rare; edges, additions, and attached slabs are the usual victims.</p></div>
-    <div class="qa"><h3>How deep does frost go in my state?</h3><p class="faq-a">No one can honestly give you a single number without your location. Frost penetration varies by state, county, and winter, from shallow in mild southern climates to very deep in the northern plains, and local building codes set footing depth from that data. Your building department publishes the required depth for your area. Footings must reach below it; that rule is the whole design defense against heave.</p></div>
+  <p class="body dropcap">Frost heave starts when a freezing front moves down into wet ground. Just ahead of that front, thin films of unfrozen water cling to soil particles, and the frozen soil above pulls that water upward through the fine pores of silt and clay. The arriving water freezes onto the bottom of a growing ice layer, an ice lens, which thickens as long as water keeps feeding it. Each lens lifts everything above it. Several lenses at different depths can stack their lift, which is how inches of movement accumulate over a single cold season.</p>
+  <p class="body">The process explains its own preferences. Coarse gravel and clean sand barely heave because their large pores do not draw water upward. Silts heave the most, and fine clays heave moderately while also swelling. In Des Moines, freeze-thaw cycling works on older masonry and stone foundations every cold season, and in Cedar Rapids long, cold, snowy winters give lenses months of steady growth. Water supply decides severity: a wet fall followed by hard cold is the classic recipe for a bad heave year.</p>
+  <div class="qa-grid">
+    <div class="qa-card"><p class="q"><span class="qa-tag">Q.</span>Can frost heave lift a foundation?</p><p class="a faq-a"><span class="qa-tag">A.</span>Yes, frost heave can lift a foundation, but it lifts shallow ones. Footings poured above the depth frost reaches, common on additions, garages, porches, and older construction, sit within the freezing zone and can be jacked upward by growing ice lenses. The main footings of a house built to local code sit below frost reach, so whole-house lifting is rare; edges, additions, and attached slabs are the usual victims.</p></div>
+    <div class="qa-card"><p class="q"><span class="qa-tag">Q.</span>How deep does frost go in my state?</p><p class="a faq-a"><span class="qa-tag">A.</span>No one can honestly give you a single number without your location. Frost penetration varies by state, county, and winter, from shallow in mild southern climates to very deep in the northern plains, and local building codes set footing depth from that data. Your building department publishes the required depth for your area. Footings must reach below it; that rule is the whole design defense against heave.</p></div>
+  </div>
 </section>
 <section>
   <h2>Frost Heave vs Settlement: Telling Them Apart</h2>
-  <p>Frost heave vs settlement is the key diagnosis on this page, and the calendar tells most of it. Heave pushes structures up in winter and lets them settle back as thaw completes in spring, so the same door sticks in January and swings free in May. Settlement moves one way, down, in every season, and doors that stick from settlement stick in August too. Heave also tends to be patchy, lifting the exposed north side or the shallow end of a slab, while settlement follows the load and the weak soil.</p>
-  <p>The winter house lifting pattern adds a second test: compare levels across seasons, not within one. Photograph crack widths and door gaps in mid-winter and again after full thaw. If the house returns to its previous position, you are watching heave and the answer is prevention. If each spring ends slightly lower than the last, settlement is accumulating underneath the heave, and that combination needs an engineer, because piers installed against a misread diagnosis fix the wrong problem.</p>
-    <div class="qa"><h3>Does frost heave go away in spring?</h3><p class="faq-a">Mostly, yes. Classic frost heave goes away as the ground thaws and ice lenses melt, and the lifted slab, porch, or footing settles back toward its original position by late spring. Two cautions: the return is often uneven, leaving a slight permanent tilt, and repeated seasons can ratchet a structure out of place a little at a time. Confirm the return happened; do not just assume it did.</p></div>
-    <div class="qa"><h3>How do I tell frost heave from settlement?</h3><p class="faq-a">Watch the direction and the season. Heave moves things up, mostly in winter, and reverses at thaw; settlement moves things down and never reverses. Heave favors shallow, exposed elements like porch slabs and garage floors, and cracks from heave often partly close in spring. Settlement favors loaded footings, progresses year-round, and pairs with sloping floors and doors that stick in summer. Seasonal reversal is the strongest single tell.</p></div>
+  <p class="body dropcap">Frost heave vs settlement is the key diagnosis on this page, and the calendar tells most of it. Heave pushes structures up in winter and lets them settle back as thaw completes in spring, so the same door sticks in January and swings free in May. Settlement moves one way, down, in every season, and doors that stick from settlement stick in August too. Heave also tends to be patchy, lifting the exposed north side or the shallow end of a slab, while settlement follows the load and the weak soil.</p>
+  <p class="body">The winter house lifting pattern adds a second test: compare levels across seasons, not within one. Photograph crack widths and door gaps in mid-winter and again after full thaw. If the house returns to its previous position, you are watching heave and the answer is prevention. If each spring ends slightly lower than the last, settlement is accumulating underneath the heave, and that combination needs an engineer, because piers installed against a misread diagnosis fix the wrong problem.</p>
+  <div class="qa-grid">
+    <div class="qa-card"><p class="q"><span class="qa-tag">Q.</span>Does frost heave go away in spring?</p><p class="a faq-a"><span class="qa-tag">A.</span>Mostly, yes. Classic frost heave goes away as the ground thaws and ice lenses melt, and the lifted slab, porch, or footing settles back toward its original position by late spring. Two cautions: the return is often uneven, leaving a slight permanent tilt, and repeated seasons can ratchet a structure out of place a little at a time. Confirm the return happened; do not just assume it did.</p></div>
+    <div class="qa-card"><p class="q"><span class="qa-tag">Q.</span>How do I tell frost heave from settlement?</p><p class="a faq-a"><span class="qa-tag">A.</span>Watch the direction and the season. Heave moves things up, mostly in winter, and reverses at thaw; settlement moves things down and never reverses. Heave favors shallow, exposed elements like porch slabs and garage floors, and cracks from heave often partly close in spring. Settlement favors loaded footings, progresses year-round, and pairs with sloping floors and doors that stick in summer. Seasonal reversal is the strongest single tell.</p></div>
+  </div>
 </section>
 <section>
   <h2>What Heaves Most: Slabs, Porches, Additions, and Shallow Footings</h2>
-  <p>Exposure decides the victim list. A frost heave garage floor is common because the slab is shallow, unheated at its edges, and fed by snowmelt and driveway runoff. A frost heave porch slab is almost expected in cold climates: small, shallow, unheated, and open to cold air on several sides. Additions and bump-outs heave where their footings were poured shallower than the main house&#x27;s, a frequent shortcut in older work. Fence posts and deck footings are the neighborhood demonstration, tilting a little further each winter.</p>
-  <p>The main house foundation usually survives because its footings extend below frost penetration and the building&#x27;s heat leaks into surrounding soil. Where the house does suffer is at junctions: the porch heaving against the wall, the garage slab lifting against the footing, the addition moving on a different schedule from the original structure. Those junctions crack, separate, and admit water, which then feeds next winter&#x27;s lenses. In Madison, where historic near-east and near-west homes sit between lakes with a high water table nearby, water supply for heaving is rarely in short supply.</p>
-    <div class="qa"><h3>How do you protect shallow footings from frost?</h3><p class="faq-a">Protect shallow footings by attacking the ingredients: keep soil beside them as dry as possible with grading, gutters, and downspout extensions; avoid watering or irrigation against the wall in late fall; and insulate where a professional recommends it, since insulation slows the freezing front&#x27;s reach. For new work, the real protection is depth: footings extended below local frost penetration, on drained, compacted soil, as code requires.</p></div>
-    <div class="qa"><h3>My porch footing cracked from heaving. Should I worry?</h3><p class="faq-a">Usually not a structural emergency, but not something to ignore. Patching the crack treats the symptom; the cause is a shallow, wet footing still inside the frost zone, and it will move again next winter. Stabilize the situation with drainage first. If the footing has cracked through, if the porch pulls on the house framing, or if each spring ends lower than the last, get it evaluated before rebuilding anything.</p></div>
+  <p class="body dropcap">Exposure decides the victim list. A frost heave garage floor is common because the slab is shallow, unheated at its edges, and fed by snowmelt and driveway runoff. A frost heave porch slab is almost expected in cold climates: small, shallow, unheated, and open to cold air on several sides. Additions and bump-outs heave where their footings were poured shallower than the main house&#x27;s, a frequent shortcut in older work. Fence posts and deck footings are the neighborhood demonstration, tilting a little further each winter.</p>
+  <p class="body">The main house foundation usually survives because its footings extend below frost penetration and the building&#x27;s heat leaks into surrounding soil. Where the house does suffer is at junctions: the porch heaving against the wall, the garage slab lifting against the footing, the addition moving on a different schedule from the original structure. Those junctions crack, separate, and admit water, which then feeds next winter&#x27;s lenses. In Madison, where historic near-east and near-west homes sit between lakes with a high water table nearby, water supply for heaving is rarely in short supply.</p>
+  <div class="qa-grid">
+    <div class="qa-card"><p class="q"><span class="qa-tag">Q.</span>How do you protect shallow footings from frost?</p><p class="a faq-a"><span class="qa-tag">A.</span>Protect shallow footings by attacking the ingredients: keep soil beside them as dry as possible with grading, gutters, and downspout extensions; avoid watering or irrigation against the wall in late fall; and insulate where a professional recommends it, since insulation slows the freezing front&#x27;s reach. For new work, the real protection is depth: footings extended below local frost penetration, on drained, compacted soil, as code requires.</p></div>
+    <div class="qa-card"><p class="q"><span class="qa-tag">Q.</span>My porch footing cracked from heaving. Should I worry?</p><p class="a faq-a"><span class="qa-tag">A.</span>Usually not a structural emergency, but not something to ignore. Patching the crack treats the symptom; the cause is a shallow, wet footing still inside the frost zone, and it will move again next winter. Stabilize the situation with drainage first. If the footing has cracked through, if the porch pulls on the house framing, or if each spring ends lower than the last, get it evaluated before rebuilding anything.</p></div>
+  </div>
 </section>
 <section>
   <h2>Prevention and Repair: What Actually Works</h2>
-  <p>Prevention means removing one of the three ingredients, and water is the practical one. Grade soil so meltwater and roof runoff move away from shallow structures. Extend downspouts well past porches and slabs. Fix irrigation and plumbing leaks near footings, and avoid late-fall soaking of beds against the house. In the coldest exposures, rigid insulation placed by a professional, either vertically at a shallow footing or as a horizontal wing in the soil beside it, keeps ground heat in and frost out, and is a recognized frost-protection method for shallow foundations.</p>
-  <p>Repair follows the diagnosis. Heaved slabs and porches that return to position each spring usually need drainage correction and joint sealing, not replacement. Structures that have ratcheted out of place may need re-leveling or, for slabs, lifting such as slabjacking at $500 to $1,500 per section. Where a true footing has failed or settlement is mixed into the picture, an independent engineer evaluation at about $350 to $600 sorts heave from settlement before anyone sells you piers at $1,000 to $2,500 each. FoundationMatch is a matching service, not a contractor; we can connect you with local companies once the diagnosis is clear.</p>
-    <div class="qa"><h3>How is frost heave repaired?</h3><p class="faq-a">Frost heave repair starts with drainage, not concrete: redirect roof and surface water away from the structure, let a full thaw complete, then re-measure. Porches and slabs that return to level usually need only joint sealing and the drainage fix. Slabs that stay tilted can be lifted; persistent footing problems on additions may need deeper support. Repairing before the thaw finishes means measuring a moving target.</p></div>
-    <div class="qa"><h3>Is it a mistake to repair heave damage in mid-winter?</h3><p class="faq-a">Waiting is not neglect here; it is the correct move. A slab or porch measured mid-heave is at its worst and will improve on its own at thaw, so sealing, lifting, or replacing it in January fixes a position it will not keep. Use the winter to document, photograph, and plan drainage work. Schedule the professional evaluation for after full thaw, when measurements describe the structure&#x27;s real resting position.</p></div>
+  <p class="body dropcap">Prevention means removing one of the three ingredients, and water is the practical one. Grade soil so meltwater and roof runoff move away from shallow structures. Extend downspouts well past porches and slabs. Fix irrigation and plumbing leaks near footings, and avoid late-fall soaking of beds against the house. In the coldest exposures, rigid insulation placed by a professional, either vertically at a shallow footing or as a horizontal wing in the soil beside it, keeps ground heat in and frost out, and is a recognized frost-protection method for shallow foundations.</p>
+  <p class="body">Repair follows the diagnosis. Heaved slabs and porches that return to position each spring usually need drainage correction and joint sealing, not replacement. Structures that have ratcheted out of place may need re-leveling or, for slabs, lifting such as slabjacking at $500 to $1,500 per section. Where a true footing has failed or settlement is mixed into the picture, an independent engineer evaluation at about $350 to $600 sorts heave from settlement before anyone sells you piers at $1,000 to $2,500 each. FoundationMatch is a matching service, not a contractor; we can connect you with local companies once the diagnosis is clear.</p>
+  <div class="qa-grid">
+    <div class="qa-card"><p class="q"><span class="qa-tag">Q.</span>How is frost heave repaired?</p><p class="a faq-a"><span class="qa-tag">A.</span>Frost heave repair starts with drainage, not concrete: redirect roof and surface water away from the structure, let a full thaw complete, then re-measure. Porches and slabs that return to level usually need only joint sealing and the drainage fix. Slabs that stay tilted can be lifted; persistent footing problems on additions may need deeper support. Repairing before the thaw finishes means measuring a moving target.</p></div>
+    <div class="qa-card"><p class="q"><span class="qa-tag">Q.</span>Is it a mistake to repair heave damage in mid-winter?</p><p class="a faq-a"><span class="qa-tag">A.</span>Waiting is not neglect here; it is the correct move. A slab or porch measured mid-heave is at its worst and will improve on its own at thaw, so sealing, lifting, or replacing it in January fixes a position it will not keep. Use the winter to document, photograph, and plan drainage work. Schedule the professional evaluation for after full thaw, when measurements describe the structure&#x27;s real resting position.</p></div>
+  </div>
 </section>
-<section>
+<section class="faq">
   <h2>Frequently asked questions</h2>
-    <div class="qa"><h3>Can frost heave cause permanent damage, or does it always settle back?</h3><p class="faq-a">Yes, when it comes back unevenly. Soil rarely thaws and settles at exactly the same rate across a whole footing or slab, so a porch, slab section, or addition can finish spring slightly lower, or tilted, from where it started fall. Repeated seasons compound the difference. A one-time heave that fully returns is a warning; a structure that ends each spring lower than the last is accumulating real settlement.</p></div>
-    <div class="qa"><h3>What are the clearest frost heave signs?</h3><p class="faq-a">Frost heave signs include a porch or step that rises and separates from the house in winter, garage doors that stop sealing at the bottom, new cracks appearing in cold months, fence posts tilting, and floors or slabs that feel higher on the outside edge. The calendar is the biggest clue: heave builds through the coldest weeks and begins relaxing as the ground thaws from the top down.</p></div>
-    <div class="qa"><h3>Does frost heave affect garage floors?</h3><p class="faq-a">Yes, and it is a familiar complaint in Iowa and Wisconsin: a frost heave garage floor can lift enough to crack or change how the door closes, then drop back in spring. The slab edge near the overhead door is most exposed to cold air and frost-susceptible fill. If the floor returns to level and cracks stay hairline, monitor it; a floor that settles lower each year needs evaluation.</p></div>
-    <div class="qa"><h3>What should I do about a porch slab that heaves every winter?</h3><p class="faq-a">A frost heave porch slab is common because porches are shallow, unheated, and exposed on multiple sides, close to ideal heaving conditions. Keep water away from its base, seal the joint where it meets the house so meltwater cannot run underneath, and improve drainage on its downhill side. If the porch is dragging on the house&#x27;s framing or its footing has cracked through, have it evaluated rather than repeatedly patching.</p></div>
-    <div class="qa"><h3>How do I prevent frost heave around my house?</h3><p class="faq-a">The single most effective step is drainage: keep water out of the soil beside and under shallow structures. Clean gutters, extend downspouts away from the foundation, regrade soil that funnels water toward the house, and fix any plumbing or irrigation leaks near footings. Heave needs water to build ice lenses, so a drier soil profile in fall means a quieter winter, whatever the temperature does.</p></div>
-    <div class="qa"><h3>When does frost heave need a professional?</h3><p class="faq-a">Call a professional when the main house is lifting rather than a porch or slab, when cracks are wide, horizontal, offset, or still growing in spring, or when doors and floors do not return to normal after thaw. Start with an independent structural engineer, typically $350 to $600, if the pattern is unclear. Pier work, if a footing truly needs it, runs $1,000 to $2,500 per pier installed.</p></div>
+  <details>
+    <summary><span class="q-no">Q.01</span>Can frost heave cause permanent damage, or does it always settle back?<span class="plus" aria-hidden="true">+</span></summary>
+    <div class="a"><p class="faq-a">Yes, when it comes back unevenly. Soil rarely thaws and settles at exactly the same rate across a whole footing or slab, so a porch, slab section, or addition can finish spring slightly lower, or tilted, from where it started fall. Repeated seasons compound the difference. A one-time heave that fully returns is a warning; a structure that ends each spring lower than the last is accumulating real settlement.</p></div>
+  </details>
+  <details>
+    <summary><span class="q-no">Q.02</span>What are the clearest frost heave signs?<span class="plus" aria-hidden="true">+</span></summary>
+    <div class="a"><p class="faq-a">Frost heave signs include a porch or step that rises and separates from the house in winter, garage doors that stop sealing at the bottom, new cracks appearing in cold months, fence posts tilting, and floors or slabs that feel higher on the outside edge. The calendar is the biggest clue: heave builds through the coldest weeks and begins relaxing as the ground thaws from the top down.</p></div>
+  </details>
+  <details>
+    <summary><span class="q-no">Q.03</span>Does frost heave affect garage floors?<span class="plus" aria-hidden="true">+</span></summary>
+    <div class="a"><p class="faq-a">Yes, and it is a familiar complaint in Iowa and Wisconsin: a frost heave garage floor can lift enough to crack or change how the door closes, then drop back in spring. The slab edge near the overhead door is most exposed to cold air and frost-susceptible fill. If the floor returns to level and cracks stay hairline, monitor it; a floor that settles lower each year needs evaluation.</p></div>
+  </details>
+  <details>
+    <summary><span class="q-no">Q.04</span>What should I do about a porch slab that heaves every winter?<span class="plus" aria-hidden="true">+</span></summary>
+    <div class="a"><p class="faq-a">A frost heave porch slab is common because porches are shallow, unheated, and exposed on multiple sides, close to ideal heaving conditions. Keep water away from its base, seal the joint where it meets the house so meltwater cannot run underneath, and improve drainage on its downhill side. If the porch is dragging on the house&#x27;s framing or its footing has cracked through, have it evaluated rather than repeatedly patching.</p></div>
+  </details>
+  <details>
+    <summary><span class="q-no">Q.05</span>How do I prevent frost heave around my house?<span class="plus" aria-hidden="true">+</span></summary>
+    <div class="a"><p class="faq-a">The single most effective step is drainage: keep water out of the soil beside and under shallow structures. Clean gutters, extend downspouts away from the foundation, regrade soil that funnels water toward the house, and fix any plumbing or irrigation leaks near footings. Heave needs water to build ice lenses, so a drier soil profile in fall means a quieter winter, whatever the temperature does.</p></div>
+  </details>
+  <details>
+    <summary><span class="q-no">Q.06</span>When does frost heave need a professional?<span class="plus" aria-hidden="true">+</span></summary>
+    <div class="a"><p class="faq-a">Call a professional when the main house is lifting rather than a porch or slab, when cracks are wide, horizontal, offset, or still growing in spring, or when doors and floors do not return to normal after thaw. Start with an independent structural engineer, typically $350 to $600, if the pattern is unclear. Pier work, if a footing truly needs it, runs $1,000 to $2,500 per pier installed.</p></div>
+  </details>
 </section>
 <section>
   <h2>Related guides</h2>
@@ -253,36 +292,58 @@
       <a class="city-card" href="sinking-foundation.html"><strong>Sinking Foundation: What It Means and How It Gets Fixed</strong></a>
   </div>
 </section>
-
-<section class="cta" id="quote">
-  <h2>Request a free foundation inspection</h2>
-  <p>Tell us where you are and what you are seeing — a local specialist will call you back to schedule it.</p>
-  <!-- PLACEHOLDER: form endpoint not connected yet. Wire action="#" to the lead
-       endpoint / CRM before launch. -->
-  <form action="#" method="post">
-    <label>Full name
-      <input type="text" name="name" autocomplete="name" required>
-    </label>
-    <label>Phone number
-      <input type="tel" name="phone" autocomplete="tel" required>
-    </label>
-    <label>City
-      <input type="text" name="city" required>
-    </label>
-    <label>What are you noticing? (optional)
-      <textarea name="details" rows="3" placeholder="Cracks, sticking doors, sloping floors, water in the basement..."></textarea>
-    </label>
-    <button type="submit">Request my free inspection</button>
-  </form>
-  <!-- PLACEHOLDER: call-tracking number goes here before launch. No number is
-       shown in the draft on purpose — do not invent one. -->
-  <p class="call-note">Prefer to talk first? [Call-tracking phone number to be added before launch]</p>
-</section>
-
-</main>
-<footer class="site-footer">
+<div class="request" id="quote">
   <div class="wrap">
-    <p><strong>FoundationMatch</strong> connects homeowners with independent local foundation specialists. We are an information and matching service, not a contractor — your inspection and repair are handled by the local professional you are matched with.</p>
+    <div>
+      <span class="mono-note">Form FM-REQ-01 · No obligation</span>
+      <h2>Request a free foundation inspection</h2>
+      <p>Tell us where you are and what you are seeing — a local specialist will call you back to schedule it. The inspection and written quote are free; you owe nothing if you decline the work.</p>
+      <p style="font-size:.9rem;">Urgent signs — active water entry, a wall visibly moving, a door that suddenly won't close — say so in the notes. Companies triage those first.</p>
+      <!-- PLACEHOLDER: call-tracking number goes here before launch. No number is
+           shown in the draft on purpose — do not invent one. -->
+      <p class="call-note">Prefer to talk first? [Call-tracking phone number to be added before launch]</p>
+    </div>
+    <!-- PLACEHOLDER: form endpoint not connected yet. Wire action="#" to the lead
+         endpoint / CRM before launch. -->
+    <form class="req-form" id="reqForm" action="#" method="post" novalidate>
+      <div>
+        <label for="f-name">Name</label>
+        <input id="f-name" name="name" type="text" autocomplete="name" placeholder="Your name" required />
+      </div>
+      <div>
+        <label for="f-city">City</label>
+        <select id="f-city" name="city">
+                <option>Des Moines, IA</option>
+                <option>Baton Rouge, LA</option>
+                <option>New Orleans, LA</option>
+                <option>Shreveport, LA</option>
+                <option>Lexington, KY</option>
+                <option>Madison, WI</option>
+                <option>Cedar Rapids, IA</option>
+                <option>Gulfport, MS</option>
+                <option>Boise, ID</option>
+                <option>Abilene, TX</option>
+        </select>
+      </div>
+      <div>
+        <label for="f-phone">Phone</label>
+        <input id="f-phone" name="phone" type="tel" autocomplete="tel" placeholder="So the local company can call you back" required />
+      </div>
+      <div>
+        <label for="f-notes">What are you seeing?</label>
+        <textarea id="f-notes" name="notes" rows="3" placeholder="e.g. Sticking doors upstairs, stair-step crack on the north wall…"></textarea>
+      </div>
+      <button class="btn" type="submit">Request my free inspection</button>
+      <p class="form-msg" id="formMsg" role="status"></p>
+      <p class="mono-note" style="margin:0;">Form preview · Requests are not sent yet</p>
+    </form>
+  </div>
+</div>
+</main>
+<footer class="site">
+  <div class="wrap">
+    <span class="f-brand">Foundation<span>Match</span></span>
+    <p><strong>FoundationMatch</strong> connects homeowners with independent local foundation specialists. We are an information and matching service, not a contractor — your inspection and repair are handled by the local professional you are matched with. Prices shown are published national ranges compiled October 2026, not quotes.</p>
     <div class="foot-cols">
     <div class="foot-col"><h3>Services</h3>
       <ul>
@@ -339,5 +400,32 @@
     </div>
   </div>
 </footer>
+<script>
+(function () {
+  var slider = document.getElementById('piers');
+  if (slider) {
+    var count = document.getElementById('pierCount');
+    var calc = document.getElementById('estCalc');
+    var total = document.getElementById('estTotal');
+    function money(n) { return '$' + n.toLocaleString('en-US'); }
+    function update() {
+      var n = parseInt(slider.value, 10);
+      count.textContent = ('0' + n).slice(-2);
+      calc.textContent = n + ' \u00d7 $1,000\u2013$2,500 per pier';
+      total.textContent = money(n * 1000) + ' \u2013 ' + money(n * 2500);
+    }
+    slider.addEventListener('input', update);
+    update();
+  }
+  var form = document.getElementById('reqForm');
+  if (form) {
+    form.addEventListener('submit', function (ev) {
+      ev.preventDefault();
+      document.getElementById('formMsg').textContent =
+        'Form preview only \u2014 this form is not connected yet. On the live site it passes your request to a local company.';
+    });
+  }
+})();
+</script>
 </body>
 </html>
