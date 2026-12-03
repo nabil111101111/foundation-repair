@@ -1,4 +1,5 @@
 User-agent: *
 Allow: /
 
+# AI / LLM guidance file: https://foundationrepair-khaki.vercel.app/llms.txt
 Sitemap: https://foundationrepair-khaki.vercel.app/sitemap.xml
